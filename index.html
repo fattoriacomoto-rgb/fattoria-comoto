@@ -309,6 +309,8 @@ h1,h2,h3{font-family:var(--f-head);letter-spacing:.04em}
 .party .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding-block:20px}
 .party p{margin:0;font-family:var(--f-head);font-weight:700;font-size:clamp(1.15rem,2.4vw,1.5rem);line-height:1.5;letter-spacing:.04em}
 .party p span{display:inline-block}
+.party .party-price{display:flex;flex-wrap:wrap;gap:0 1.6em;font-size:1.05rem;margin-top:6px;font-variant-numeric:tabular-nums}
+.party .party-note{font-family:var(--f-body);font-weight:400;font-size:.92rem;letter-spacing:0;line-height:1.85}
 .party .btn-menu{font-variant-numeric:tabular-nums}
 .info dd small{font-size:.75rem;font-weight:400;color:var(--muted);margin-left:2px}
 </style>
@@ -347,7 +349,11 @@ h1,h2,h3{font-family:var(--f-head);letter-spacing:.04em}
   <!-- 宴会・新年会のご予約案内 -->
   <div class="party">
     <div class="wrap">
-      <p><span>宴会、新年会の</span><span>ご予約承ります</span></p>
+      <div>
+        <p><span>宴会、新年会の</span><span>ご予約承ります</span></p>
+        <p class="party-price"><span>税込3,300円〜</span><span>飲み放題 2,200円</span></p>
+        <p class="party-note">ご予算に合わせてご相談します。</p>
+      </div>
       <a class="btn-menu" href="tel:0242831101">電話で予約 0242-83-1101</a>
     </div>
   </div>
